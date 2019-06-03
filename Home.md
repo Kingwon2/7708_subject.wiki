@@ -30,3 +30,4 @@
 * crawling.py - 웹에서 정보를 불러오는 파일 
 ## 라벨
 * 감정 {0 : angry}    {1 : disgust}    {2 : fear}    {3 : happy}    {4 : sad}    {5 : surprise}    {6 : neutral} 
+* 성별 {0 : woman}    {1 : man}
