@@ -29,4 +29,4 @@
 * play_music.py - 상황에 맞는 음악을 재생시키는 파일
 * crawling.py - 웹에서 정보를 불러오는 파일 
 ## 라벨
-* 감정_라벨 {0 : angry}    {1 : disgust}    {2 : fear}    {3 : happy}    {4 : sad}    {5 : surprise}    {6 : neutral} 
+* 감정 {0 : angry}    {1 : disgust}    {2 : fear}    {3 : happy}    {4 : sad}    {5 : surprise}    {6 : neutral} 
