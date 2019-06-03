@@ -20,3 +20,5 @@
 * beautifulsoup4
 * pygame
 * matplotlib
+##라이센스
+* MIT
