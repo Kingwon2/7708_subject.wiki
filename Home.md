@@ -1,4 +1,5 @@
 # 오픈소스소프트웨어 활용 
+## convolutional neural network
 ## 프로젝트 목표
 * 감정, 성별 인식률 높이기
 * 상황에 맞는 음악 재생하기
