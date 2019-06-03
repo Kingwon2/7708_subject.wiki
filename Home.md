@@ -5,3 +5,7 @@
 * 상황에 맞는 글귀 가져오기
 ## 원본 저장소
 * https://github.com/oarriaga/face_classification
+## 참여자
+* 김병진
+* 박태원
+* 한석준
