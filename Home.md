@@ -17,3 +17,5 @@
 * numpy==1.14.2
 * pandas==0.22.0
 * opencv-python==3.4.0.12
+* beautifulsoup4
+* pygame
