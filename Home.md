@@ -9,3 +9,11 @@
 * 김병진
 * 박태원
 * 한석준
+## 개발환경
+* window 10
+* 파이썬 3.6
+* tensorflow==1.7.0
+* Keras==2.1.5
+* numpy==1.14.2
+* pandas==0.22.0
+* opencv-python==3.4.0.12
