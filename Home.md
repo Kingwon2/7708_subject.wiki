@@ -21,4 +21,4 @@
 * pygame
 * matplotlib
 ## 라이센스
-* MIT[MIT](https://github.com/Kingwon2/7708_subject/wiki/%EB%9D%BC%EC%9D%B4%EC%84%BC%EC%8A%A4)
+* [MIT](https://github.com/Kingwon2/7708_subject/wiki/%EB%9D%BC%EC%9D%B4%EC%84%BC%EC%8A%A4)
