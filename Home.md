@@ -19,3 +19,4 @@
 * opencv-python==3.4.0.12
 * beautifulsoup4
 * pygame
+* matplotlib
