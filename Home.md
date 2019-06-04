@@ -27,8 +27,9 @@
 * image_emotion_gender_demo.py - main이 되는 파일, 최종 결과가 나온다.
 * train_emotion_classifier.py - 감정 학습을 시키는 파일
 * train_gender_classifier.py - 성별 학습을 시키는 파일
+* crawling.py - 웹에서 정보를 불러오는 파일
 * play_music.py - 상황에 맞는 음악을 재생시키는 파일
-* crawling.py - 웹에서 정보를 불러오는 파일 
+ 
 ## 라벨
 * 감정 {0 : angry}    {1 : disgust}    {2 : fear}    {3 : happy}    {4 : sad}    {5 : surprise}    {6 : neutral} 
 * 성별 {0 : woman}    {1 : man}
